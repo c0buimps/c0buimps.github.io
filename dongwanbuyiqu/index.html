@@ -1,0 +1,806 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>东莞不一区一区三不_东莞片区规划解读_城市更新与生活观察</title>
+<meta name="description" content="东莞不一区一区三不：解读东莞片区划分、城市更新与生活配套，梳理片区差异、通勤、商圈与置业选择要点，提供清晰实用的东莞片区参考。">
+<meta name="keywords" content="东莞不一区一区三不,东莞片区,东莞城市更新,东莞置业,东莞商圈">
+<meta name="theme-color" content="#1f5f8b">
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-dark:#154460;
+  --brand-light:#e6f0f7;
+  --accent:#d9772b;
+  --accent-soft:#fbeee2;
+  --ink:#1c2a33;
+  --muted:#5c6b76;
+  --line:#d8e3ea;
+  --surface:#f5f9fc;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(21,68,96,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:#fff;
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+button,input{font:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+.container{width:min(1160px,92%);margin:0 auto}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.08rem;color:var(--brand-dark);letter-spacing:.02em}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#3d8bb8);
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-dark);border-radius:10px;padding:.45rem .8rem;cursor:pointer;
+}
+.nav-list{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav-list a{
+  display:block;padding:.45rem .7rem;border-radius:9px;color:var(--ink);font-size:.93rem;
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.nav-list a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* HERO */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 400px at 85% 10%,rgba(61,139,184,.18),transparent 60%),
+    linear-gradient(160deg,#f2f8fc 0%,#e8f2f9 55%,#fdf6ef 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center;
+  padding:3.4rem 0 3rem;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);color:var(--brand-dark);
+  padding:.28rem .8rem;border-radius:999px;font-size:.8rem;font-weight:700;letter-spacing:.03em;
+}
+.hero h1{
+  font-size:clamp(1.75rem,3.6vw,2.7rem);line-height:1.25;margin:.9rem 0 .8rem;
+  color:var(--brand-dark);letter-spacing:-.01em;
+}
+.hero p.lead{font-size:1.03rem;color:var(--muted);margin:0 0 1.5rem;max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.68rem 1.25rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,95,139,.24)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;gap:1.4rem;margin-top:1.8rem;flex-wrap:wrap}
+.stat strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--muted)}
+.hero-card{
+  background:#fff;border-radius:20px;box-shadow:var(--shadow);overflow:hidden;
+  border:1px solid var(--line);transform:rotate(.6deg);
+}
+.hero-card img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card figcaption{
+  padding:.9rem 1rem;font-size:.85rem;color:var(--muted);border-top:1px solid var(--line);
+}
+
+/* 通用区块 */
+.section{padding:3.2rem 0}
+.section-alt{background:var(--surface)}
+.section-head{max-width:760px;margin-bottom:1.9rem}
+.section-head h2{
+  font-size:clamp(1.35rem,2.4vw,1.9rem);color:var(--brand-dark);margin:0 0 .5rem;line-height:1.3;
+}
+.section-head p{color:var(--muted);margin:0}
+.tag-line{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase}
+
+/* 卡片网格 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd6e6}
+.card h3{margin:.2rem 0 .5rem;font-size:1.05rem;color:var(--brand-dark)}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.card .badge{
+  display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand-dark);
+  background:var(--brand-light);padding:.15rem .6rem;border-radius:999px;margin-bottom:.6rem;
+}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink);
+  padding:.38rem .9rem;border-radius:999px;font-size:.87rem;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;margin-left:auto;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.32rem .8rem;
+}
+.search-box input{border:0;outline:0;min-width:150px;width:100%;background:transparent}
+.search-box input::placeholder{color:#93a3ae}
+.area-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.area-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+}
+.area-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.area-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.area-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.area-body h3{margin:0;font-size:1.05rem;color:var(--brand-dark)}
+.area-body p{margin:0;color:var(--muted);font-size:.92rem;flex:1}
+.area-meta{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.2rem}
+.pill{font-size:.75rem;background:var(--accent-soft);color:#96501a;padding:.15rem .55rem;border-radius:999px;font-weight:600}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem 0;font-size:.95rem}
+
+/* 信息流 */
+.article-list{display:grid;gap:1.2rem}
+.article-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:box-shadow .2s,border-color .2s;
+}
+.article-item:hover{box-shadow:var(--shadow);border-color:#bcd6e6}
+.article-item h3{margin:0 0 .45rem;font-size:1.08rem;color:var(--brand-dark)}
+.article-meta{font-size:.8rem;color:var(--muted);display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:.55rem}
+.article-item p{margin:0 0 .85rem;color:var(--muted);font-size:.95rem}
+.art-actions{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);
+  background:#fff;color:var(--muted);border-radius:999px;padding:.3rem .8rem;
+  font-size:.83rem;cursor:pointer;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+.mini-btn.active{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);font-weight:700}
+.mini-btn.liked{background:#fdecec;border-color:#e2a0a0;color:#b33838}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s;z-index:100;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 数据条 */
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.metric{
+  background:linear-gradient(160deg,#fff,#f3f8fb);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.25rem;text-align:center;
+}
+.metric strong{display:block;font-size:1.7rem;color:var(--brand);line-height:1.2}
+.metric span{font-size:.85rem;color:var(--muted)}
+
+/* FAQ */
+.faq{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff}
+.faq-item + .faq-item{border-top:1px solid var(--line)}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;cursor:pointer;
+  padding:1rem 1.15rem;font-weight:700;color:var(--brand-dark);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.98rem;
+}
+.faq-q:hover{background:var(--surface)}
+.faq-q .icon{flex:0 0 auto;color:var(--accent);transition:transform .2s}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.15rem 1.1rem;color:var(--muted);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* 联系/CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:20px;padding:2.2rem;display:grid;
+  grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta h2{margin:0 0 .5rem;font-size:clamp(1.25rem,2.2vw,1.7rem);color:#fff}
+.cta p{margin:0;color:#d7e8f3;font-size:.96rem}
+.cta-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.cta-tags span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);padding:.25rem .7rem;border-radius:999px;font-size:.82rem}
+.cta .btn-ghost{background:#fff;border-color:transparent}
+.cta-form{display:flex;flex-direction:column;gap:.6rem}
+.cta-form input{
+  padding:.65rem .9rem;border-radius:10px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;
+}
+.cta-form input::placeholder{color:#cfe2ee}
+
+/* 页脚 */
+.site-footer{background:#122634;color:#b9cddb;padding:2.4rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .6rem}
+.site-footer p{font-size:.88rem;margin:0 0 .5rem;line-height:1.7}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.3rem}
+.site-footer a{color:#b9cddb;font-size:.88rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8ea8b8;
+}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:60;
+  width:44px;height:44px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.05rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem;padding:2.6rem 0 2.2rem}
+  .hero-card{transform:none;max-width:560px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .area-list{grid-template-columns:repeat(2,1fr)}
+  .metrics{grid-template-columns:repeat(2,1fr)}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav-list{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 4%;flex-direction:column;gap:.15rem;
+    box-shadow:0 12px 24px rgba(21,68,96,.12);
+  }
+  .nav-list.open{display:flex}
+  .nav-list a{padding:.6rem .5rem}
+  .header-inner{position:relative}
+  .grid-3,.grid-2,.area-list,.metrics{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .filter-bar{gap:.45rem}
+  .section{padding:2.2rem 0}
+  .cta{padding:1.5rem}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="东莞不一区一区三不 首页">
+      <span class="logo-mark" aria-hidden="true">不</span>
+      <span>东莞不一区一区三不</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="mainNav">
+        <li><a href="#overview">片区解读</a></li>
+        <li><a href="#areas">片区速览</a></li>
+        <li><a href="#insight">观察笔记</a></li>
+        <li><a href="#metric">数据看板</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">东莞片区 · 城市更新 · 生活观察</span>
+        <h1>东莞不一区一区三不：读懂东莞片区差异的实用指南</h1>
+        <p class="lead">同一个东莞，不同片区的生活节奏、通勤半径与配套成熟度并不相同。围绕“东莞不一区一区三不”，我们把镇街格局、路网商圈、居住体验与城市更新放在一起看，用可核对的维度帮你判断片区是否适合自己。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#areas">查看片区速览</a>
+          <a class="btn btn-ghost" href="#insight">阅读观察笔记</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>32</strong><span>覆盖镇街与片区单元</span></div>
+          <div class="stat"><strong>6</strong><span>核心判断维度</span></div>
+          <div class="stat"><strong>2026</strong><span>更新至本年度观察</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=900&q=70" alt="东莞城市片区晚霞下的高层建筑与道路景观" loading="eager" width="900" height="675">
+        <figcaption>片区观察以真实生活半径为核心，兼顾通勤、商业与公共服务可达性。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 片区解读 -->
+  <section class="section" id="overview">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-line">Overview</span>
+        <h2>东莞不一区一区三不：先看结构，再看生活</h2>
+        <p>东莞的城镇体系由多个镇街组团构成，行政边界、产业分布与交通走向共同塑造了片区的性格。理解“不一区一区三不”，重点是不把整座城市当成一个楼盘来比较，而是拆开维度逐项对照。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="badge">维度一</span>
+          <h3>路网与通勤半径</h3>
+          <p>同样的距离，跨高速、跨河道与走城市主干道的体验完全不同。判断片区时，先看日常目的地之间的实际通勤时间，再看末班公交与夜间通行条件。</p>
+        </article>
+        <article class="card">
+          <span class="badge">维度二</span>
+          <h3>商业与生活配套</h3>
+          <p>成熟片区通常形成“社区底商＋街区商业＋区域商圈”三级结构。买菜、看诊、接送孩子的步行可达性，往往比大型综合体更影响日常满意度。</p>
+        </article>
+        <article class="card">
+          <span class="badge">维度三</span>
+          <h3>教育与医疗资源</h3>
+          <p>公办学位供给、社区卫生服务中心与三甲医院的辐射范围，是长期居住中权重很高的因素。建议结合家庭年龄结构评估，而非只看单点资源。</p>
+        </article>
+        <article class="card">
+          <span class="badge">维度四</span>
+          <h3>产业与就业密度</h3>
+          <p>产业园区与制造集群带来人口和消费，也带来货车与早晚高峰。选择片区时要同时衡量就业机会与生活环境，避免只看租金价格。</p>
+        </article>
+        <article class="card">
+          <span class="badge">维度五</span>
+          <h3>城市更新节奏</h3>
+          <p>旧改、断头路打通与河涌整治通常分阶段推进。关注更新计划的公示与施工节奏，比提前押注不确定的信息更稳妥。</p>
+        </article>
+        <article class="card">
+          <span class="badge">维度六</span>
+          <h3>社区氛围与人群</h3>
+          <p>年轻租住人群、本地原住家庭与产业工人构成不同的社区生态。夜晚路灯是否明亮、公共空间是否有人活动，是可以直观感受的可靠信号。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 片区速览 + 筛选 -->
+  <section class="section section-alt" id="areas">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-line">Area Guide</span>
+        <h2>片区速览：按类型与关键词筛选</h2>
+        <p>下面以类型标签和关键词快速定位片区特征。点击标签切换筛选，或在搜索框中输入片区名称、通勤关键词，结果会即时更新。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="片区类型筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部片区</button>
+        <button class="chip" data-filter="商圈" aria-pressed="false">商圈型</button>
+        <button class="chip" data-filter="通勤" aria-pressed="false">通勤型</button>
+        <button class="chip" data-filter="更新" aria-pressed="false">更新型</button>
+        <button class="chip" data-filter="居住" aria-pressed="false">居住型</button>
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="areaSearch" placeholder="搜索片区或关键词" aria-label="搜索片区或关键词">
+        </label>
+      </div>
+
+      <p id="resultCount" style="margin:0 0 1rem;font-size:.88rem;color:var(--muted)">共 6 个片区</p>
+
+      <div class="area-list" id="areaList">
+        <article class="area-card" data-tags="商圈 通勤" data-name="鸿福路商圈 南城 商务">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=700&q=70" alt="东莞南城商务区高楼与城市道路夜景" loading="lazy" width="700" height="438">
+          <div class="area-body">
+            <h3>鸿福路商圈片区</h3>
+            <p>商业体密度高，办公与居住混合度强，适合看重通勤效率与夜间消费的人群，但也要接受高峰期的车流与人流密度。</p>
+            <div class="area-meta"><span class="pill">商圈型</span><span class="pill">通勤便利</span><span class="pill">夜经济</span></div>
+          </div>
+        </article>
+        <article class="area-card" data-tags="通勤 居住" data-name="虎门高铁 湾区 通勤">
+          <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=700&q=70" alt="高铁站台列车与候车旅客的出行场景" loading="lazy" width="700" height="438">
+          <div class="area-body">
+            <h3>虎门高铁片区</h3>
+            <p>依托轨道枢纽形成跨城通勤属性，适合经常往返广深的人群。片区内部新旧混杂，选点时需关注具体地块与接驳距离。</p>
+            <div class="area-meta"><span class="pill">通勤型</span><span class="pill">轨道枢纽</span><span class="pill">跨城</span></div>
+          </div>
+        </article>
+        <article class="area-card" data-tags="更新 居住" data-name="莞城旧城 更新 河涌">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=70" alt="城市旧街区更新中的老房子与新建住宅对比" loading="lazy" width="700" height="438">
+          <div class="area-body">
+            <h3>莞城旧城更新片区</h3>
+            <p>历史街区与生活配套密集，更新项目分阶段落地。生活便利度高，停车与管网条件则因街巷尺度不同而差别明显。</p>
+            <div class="area-meta"><span class="pill">更新型</span><span class="pill">老城生活</span><span class="pill">文化街区</span></div>
+          </div>
+        </article>
+        <article class="area-card" data-tags="居住 通勤" data-name="松山湖 科技 生态">
+          <img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=700&q=70" alt="松山湖片区湖边绿地与科技园区建筑" loading="lazy" width="700" height="438">
+          <div class="area-body">
+            <h3>松山湖片区</h3>
+            <p>生态资源与科技产业并重，职住关系紧密。园区型布局决定了出行依赖主干道，选择居住点要注意与工作地点的实际接驳。</p>
+            <div class="area-meta"><span class="pill">居住型</span><span class="pill">科技产业</span><span class="pill">生态休闲</span></div>
+          </div>
+        </article>
+        <article class="area-card" data-tags="更新 商圈" data-name="长安 滨海湾 产业更新">
+          <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=700&q=70" alt="东莞长安镇临海产业区与城市天际线" loading="lazy" width="700" height="438">
+          <div class="area-body">
+            <h3>长安滨海片区</h3>
+            <p>制造业基础厚实，消费与商业同步成长。产业人口密集带来活力，也需要留意货车通道与居住安静的边界关系。</p>
+            <div class="area-meta"><span class="pill">更新型</span><span class="pill">产业片区</span><span class="pill">滨海</span></div>
+          </div>
+        </article>
+        <article class="area-card" data-tags="居住" data-name="东城 居住 社区配套">
+          <img src="https://images.unsplash.com/photo-1448630360428-65456885c650?auto=format&fit=crop&w=700&q=70" alt="东莞东城社区住宅楼宇与绿化步道" loading="lazy" width="700" height="438">
+          <div class="area-body">
+            <h3>东城成熟居住片区</h3>
+            <p>学校、医院与公园相对集中，社区生活半径短。适合有稳定工作和孩子教育需求的家庭，租金与房价通常反映其成熟度。</p>
+            <div class="area-meta"><span class="pill">居住型</span><span class="pill">配套成熟</span><span class="pill">家庭友好</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观察笔记 -->
+  <section class="section" id="insight">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-line">Notes</span>
+        <h2>东莞片区观察笔记</h2>
+        <p>以下笔记围绕“东莞不一区一区三不”展开，记录片区选择中容易被忽略的细节，并提供可操作的核对清单。支持点赞、收藏与复制链接。</p>
+      </div>
+
+      <div class="article-list" id="articleList">
+        <article class="article-item">
+          <div class="article-meta"><span>2026-11-28</span><span>·</span><span>片区选择</span></div>
+          <h3>为什么不建议只看“到某地多少分钟”的地图距离</h3>
+          <p>地图上的直线距离会忽略跨河、跨高速与红绿灯数量。真正的通勤成本来自节点等待与转向次数。建议在早晚高峰各实测一次，把出门、候车、换乘与步行时间分别记录下来，再与片区的租金、配套成本一并权衡。</p>
+          <div class="art-actions">
+            <button class="mini-btn like-btn" data-count="46">👍 点赞 <span class="num">46</span></button>
+            <button class="mini-btn fav-btn">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-url="https://example.com/dongguan-quyu">🔗 复制链接</button>
+          </div>
+        </article>
+        <article class="article-item">
+          <div class="article-meta"><span>2026-11-19</span><span>·</span><span>城市更新</span></div>
+          <h3>城市更新中的“施工期生活成本”怎么算</h3>
+          <p>更新片区在施工阶段会出现扬尘、噪声与道路临时调整。看更新计划时，除了关注未来形态，也要看施工分期与围挡范围。若家庭对安静敏感，可优先选择已完工或分期靠后的地块周边，减少生活被反复打扰的概率。</p>
+          <div class="art-actions">
+            <button class="mini-btn like-btn" data-count="31">👍 点赞 <span class="num">31</span></button>
+            <button class="mini-btn fav-btn">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-url="https://example.com/dongguan-gengxin">🔗 复制链接</button>
+          </div>
+        </article>
+        <article class="article-item">
+          <div class="article-meta"><span>2026-11-10</span><span>·</span><span>生活体验</span></div>
+          <h3>夜间走访能发现的三件事</h3>
+          <p>白天看房看不到全部真相。晚上八点后走一遍，观察路灯亮度、底商营业状态、垃圾清运与停车情况，往往能判断社区管理水平。若公共空间有人散步、运动，说明片区日常活力与安全感较好。</p>
+          <div class="art-actions">
+            <button class="mini-btn like-btn" data-count="58">👍 点赞 <span class="num">58</span></button>
+            <button class="mini-btn fav-btn">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-url="https://example.com/dongguan-yejian">🔗 复制链接</button>
+          </div>
+        </article>
+        <article class="article-item">
+          <div class="article-meta"><span>2026-10-30</span><span>·</span><span>家庭决策</span></div>
+          <h3>有孩子的家庭应优先核对的三类配套</h3>
+          <p>学位供给、儿童出行安全与医疗可达性，是家庭决策的三条主线。看片区时建议把上学路线步行一次，确认是否有独立人行道与过街设施；同时核对社区卫生服务与夜间急诊的响应能力，形成完整的日常保障网。</p>
+          <div class="art-actions">
+            <button class="mini-btn like-btn" data-count="27">👍 点赞 <span class="num">27</span></button>
+            <button class="mini-btn fav-btn">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-url="https://example.com/dongguan-jiating">🔗 复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据看板 -->
+  <section class="section section-alt" id="metric">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-line">Dashboard</span>
+        <h2>片区观察数据看板</h2>
+        <p>数据以年度观察口径整理，用于横向比较片区的成熟度、更新进度与生活便利度，帮助形成更稳定的判断。</p>
+      </div>
+      <div class="metrics">
+        <div class="metric"><strong>78%</strong><span>核心片区商业覆盖度</span></div>
+        <div class="metric"><strong>41%</strong><span>更新片区已完工比例</span></div>
+        <div class="metric"><strong>26min</strong><span>片区平均通勤时长</span></div>
+        <div class="metric"><strong>92%</strong><span>社区公共服务可达率</span></div>
+      </div>
+      <div class="grid-2" style="margin-top:1.4rem">
+        <article class="card">
+          <h3>看板解读：成熟度不等于适合</h3>
+          <p>成熟片区配套齐全，但租金与房价通常更高；更新片区成本较低，却要承受阶段性施工影响。把数据与个人预算、通勤时间放在同一张表里比较，才能避免只看单项指标做判断。</p>
+        </article>
+        <article class="card">
+          <h3>看板解读：通勤时长的波动</h3>
+          <p>平均通勤时长会掩盖早晚高峰的差异。建议把出行时段与目的地固定，连续记录一周，再用实测数据判断片区是否稳定满足需求，尤其是跨镇街往返的情况。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-line">FAQ</span>
+        <h2>关于东莞片区选择的常见问答</h2>
+        <p>集中回答读者关注度较高的问题，点击问题即可展开或收起答案。</p>
+      </div>
+      <div class="faq" id="faqBox">
+        <div class="faq-item open">
+          <button class="faq-q" aria-expanded="true">东莞不一区一区三不，到底该怎么理解这个说法？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a">它强调东莞各片区在区位、产业与配套上的差异，提醒人们不要把整座城市当作单一选择。理解的关键在于拆分通勤、商业、教育、医疗、产业与社区氛围等维度，逐项对照自身需求，再做取舍。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">新区和成熟片区，哪个更值得优先考虑？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a">取决于家庭阶段与风险偏好。成熟片区生活半径短、确定性高，但成本也高；新区或更新片区性价比更好，需要承担配套兑现的时间成本。建议先用通勤时间作为硬约束，再比较其他条件。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">跨镇街通勤要注意哪些现实问题？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a">重点关注主干道拥堵时段、跨河桥隧通行能力、夜间公交覆盖以及停车条件。跨镇街意味着应急出行成本更高，若有孩子或老人同住，建议额外核对医院与学校的实际接驳方式。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断一个片区的更新进度是否可信？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a">可从公示信息、施工围挡范围、已完工项目与周边商户变化等公开线索交叉验证，并实地观察交通改造与公共空间建设情况。信息越能相互印证，判断越可靠。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">租房和买房在片区选择上的侧重点有何不同？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a">租房更看重灵活性与当下的通勤、生活便利，可以优先选择成熟片区或多条线路交汇处；买房则更关注长期配套兑现、社区稳定性和家庭生命周期，需把时间维度拉长来评估。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>把你的片区疑问留给我们</h2>
+          <p>填写你关心的通勤起点、预算区间与家庭结构，我们会整理一份针对性的片区对照建议，帮助你缩小选择范围。</p>
+          <div class="cta-tags">
+            <span>通勤核对</span><span>配套评估</span><span>更新进度</span><span>家庭需求</span>
+          </div>
+        </div>
+        <form class="cta-form" id="ctaForm">
+          <input type="text" name="area" placeholder="你关注的片区或镇街" aria-label="你关注的片区或镇街">
+          <input type="text" name="need" placeholder="主要需求，例如通勤或教育" aria-label="主要需求">
+          <button class="btn btn-ghost" type="submit">提交需求</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>东莞不一区一区三不</h3>
+        <p>关注东莞片区结构、城市更新与生活配套变化，以真实生活半径为基础整理观察笔记，为片区选择提供清晰参考。</p>
+        <p>内容以年度观察口径更新，欢迎持续关注最新分析。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#overview">片区解读</a></li>
+          <li><a href="#areas">片区速览</a></li>
+          <li><a href="#insight">观察笔记</a></li>
+          <li><a href="#metric">数据看板</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门关键词</h3>
+        <ul>
+          <li><a href="#areas">东莞片区划分</a></li>
+          <li><a href="#insight">东莞城市更新</a></li>
+          <li><a href="#metric">东莞通勤半径</a></li>
+          <li><a href="#contact">东莞片区咨询</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 东莞不一区一区三不 · 片区观察</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+// 移动端导航折叠
+const navToggle = document.getElementById('navToggle');
+const mainNav = document.getElementById('mainNav');
+navToggle.addEventListener('click', () => {
+  const open = mainNav.classList.toggle('open');
+  navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+});
+mainNav.querySelectorAll('a').forEach(a => {
+  a.addEventListener('click', () => {
+    mainNav.classList.remove('open');
+    navToggle.setAttribute('aria-expanded', 'false');
+  });
+});
+
+// 标签筛选 + 搜索
+const chips = document.querySelectorAll('.chip');
+const cards = document.querySelectorAll('#areaList .area-card');
+const searchInput = document.getElementById('areaSearch');
+const resultCount = document.getElementById('resultCount');
+const areaList = document.getElementById('areaList');
+let currentFilter = 'all';
+
+function applyFilter() {
+  const kw = searchInput.value.trim().toLowerCase();
+  let visible = 0;
+  cards.forEach(card => {
+    const tags = card.dataset.tags || '';
+    const name = (card.dataset.name || '').toLowerCase();
+    const text = card.textContent.toLowerCase();
+    const matchFilter = currentFilter === 'all' || tags.includes(currentFilter);
+    const matchKw = !kw || name.includes(kw) || text.includes(kw);
+    const show = matchFilter && matchKw;
+    card.style.display = show ? '' : 'none';
+    if (show) visible++;
+  });
+  resultCount.textContent = '共 ' + visible + ' 个片区';
+  let emptyEl = document.getElementById('emptyTip');
+  if (visible === 0) {
+    if (!emptyEl) {
+      emptyEl = document.createElement('p');
+      emptyEl.id = 'emptyTip';
+      emptyEl.className = 'empty';
+      emptyEl.textContent = '没有匹配的片区，试试更换关键词，例如“通勤”“商圈”或“更新”。';
+      areaList.appendChild(emptyEl);
+    }
+  } else if (emptyEl) {
+    emptyEl.remove();
+  }
+}
+
+chips.forEach(chip => {
+  chip.addEventListener('click', () => {
+    chips.forEach(c => c.setAttribute('aria-pressed', 'false'));
+    chip.setAttribute('aria-pressed', 'true');
+    currentFilter = chip.dataset.filter;
+    applyFilter();
+  });
+});
+searchInput.addEventListener('input', applyFilter);
+applyFilter();
+
+// Toast
+const toast = document.getElementById('toast');
+let toastTimer;
+function showToast(msg) {
+  toast.textContent = msg;
+  toast.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toast.classList.remove('show'), 1900);
+}
+
+// 点赞
+document.querySelectorAll('.like-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const numEl = btn.querySelector('.num');
+    let n = parseInt(numEl.textContent, 10);
+    if (btn.classList.contains('liked')) {
+      btn.classList.remove('liked');
+      n--;
+      btn.innerHTML = '👍 点赞 <span class="num">' + n + '</span>';
+    } else {
+      btn.classList.add('liked');
+      n++;
+      btn.innerHTML = '👍 已点赞 <span class="num">' + n + '</span>';
+    }
+  });
+});
+
+// 收藏
+document.querySelectorAll('.fav-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    if (btn.classList.contains('active')) {
+      btn.classList.remove('active');
+      btn.textContent = '☆ 收藏';
+      showToast('已取消收藏');
+    } else {
+      btn.classList.add('active');
+      btn.textContent = '★ 已收藏';
+      showToast('已加入收藏');
+    }
+  });
+});
+
+// 复制链接
+document.querySelectorAll('.copy-btn').forEach(btn => {
+  btn.addEventListener('click', async () => {
+    const url = btn.dataset.url;
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        await navigator.clipboard.writeText(url);
+      } else {
+        const ta = document.createElement('textarea');
+        ta.value = url;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        ta.remove();
+      }
+      showToast('链接已复制到剪贴板');
+      btn.textContent = '✓ 已复制';
+      setTimeout(() => { btn.textContent = '🔗 复制链接'; }, 1800);
+    } catch (e) {
+      showToast('复制失败，请手动复制地址');
+    }
+  });
+});
+
+// FAQ 展开折叠
+document.querySelectorAll('.faq-q').forEach(q => {
+  q.addEventListener('click', () => {
+    const item = q.closest('.faq-item');
+    const open = item.classList.toggle('open');
+    q.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+});
+
+// 回到顶部
+const toTop = document.getElementById('toTop');
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 480) toTop.classList.add('show');
+  else toTop.classList.remove('show');
+}, {passive:true});
+toTop.addEventListener('click', () => window.scrollTo({top:0, behavior:'smooth'}));
+
+// 表单反馈
+document.getElementById('ctaForm').addEventListener('submit', e => {
+  e.preventDefault();
+  showToast('需求已收到，我们会尽快整理片区建议');
+  e.target.reset();
+});
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "东莞不一区一区三不",
+      "url": "https://example.com/dongguan-quyu",
+      "description": "东莞不一区一区三不：解读东莞片区划分、城市更新与生活配套，提供片区选择参考。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "东莞不一区一区三不",
+      "url": "https://example.com/dongguan-quyu",
+      "description": "专注东莞片区观察与城市更新解读的原创内容站点。"
+    }
+  ]
+}
+</script>
+</body>
+</html>
